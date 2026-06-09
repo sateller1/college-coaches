@@ -682,7 +682,7 @@ Simmons University,Juliette Zito,Assistant Coach,,,Great Northeast Athletic Conf
 Simmons University,Talia Smaller,Assistant Coach,,,Great Northeast Athletic Conference,MA,Women's
 Simpson College,"Brent
 										 
-															Matthias",Title:Head Softball Coach,brent.matthias@simpson.edu,Phone:515-961-1337,American Rivers Conference,IA,Women's
+															Matthias",Title:Head Softball Coach,brent.matthias@simpson.edu,515-961-1337,American Rivers Conference,IA,Women's
 Simpson College,"Kelsey
 										 
 															Aikey",Title:Assoc. Head Softball Coach,kelsey.aikey@simpson.edu,Phone:,American Rivers Conference,IA,Women's
@@ -691,13 +691,13 @@ Simpson College,"Kyle
 															Owens",Title:Asst. Softball Coach,kyle.owens@simpson.edu,Phone:,American Rivers Conference,IA,Women's
 Simpson College,"Addy
 										 
-															Pender",Title:Asst. Softball Coach,${bio.get(,Phone:,American Rivers Conference,IA,Women's
+															Pender",Title:Asst. Softball Coach,,Phone:,American Rivers Conference,IA,Women's
 Simpson College,"Ron
 										 
 															Reusche",Title:Asst. Softball Coach,ron.reusche@simpson.edu,Phone:,American Rivers Conference,IA,Women's
 Simpson College,"Carlye
 										 
-															Satterwhite",Title:Asst. Softball Coach,${bio.get(,Phone:,American Rivers Conference,IA,Women's
+															Satterwhite",Title:Asst. Softball Coach,,Phone:,American Rivers Conference,IA,Women's
 Skidmore College,Liz Neubinski,Head Softball Coach,,,Liberty League,NY,Women's
 Skidmore College,Bob Dean,Assistant Softball Coach,,,Liberty League,NY,Women's
 Skidmore College,Alexis Cooke,Assistant Softball Coach,,,Liberty League,NY,Women's
