@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert swim times between SCY, SCM, and LCM with a classic Colorado Timing-style converter. Built for college recruiting comparisons.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.collegecoaches.us/swim-time-converter.html">
+  <meta property="og:site_name" content="College Coach Directory">
+  <meta property="og:title" content="Swim Time Converter | SCY, SCM, LCM">
+  <meta property="og:description" content="Convert swimming times between short course yards, short course meters, and long course meters.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.collegecoaches.us/swim-time-converter.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Swim Time Converter | SCY, SCM, LCM">
+  <meta name="twitter:description" content="Convert swimming times between short course yards, short course meters, and long course meters.">
+  <title>Swim Time Converter | SCY, SCM, LCM | CollegeCoaches.us</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebApplication","name":"Swim Time Converter","description":"Convert swim times between SCY, SCM, and LCM using Colorado Timing-style conversion factors.","url":"https://www.collegecoaches.us/swim-time-converter.html","applicationCategory":"SportsApplication","operatingSystem":"Any","isPartOf":{"@type":"WebSite","name":"College Coach Directory","url":"https://www.collegecoaches.us/"}}
+  </script>
+  <script src="scripts/swimTimeConverter.js" defer></script>
+</head>
+<body class="text-page">
+  <header>
+    <h1>College Coach Directory</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="mens-soccer.html">Men's Soccer</a>
+      <a href="womens-soccer.html">Women's Soccer</a>
+      <a href="mens-lacrosse.html">Men's Lacrosse</a>
+      <a href="womens-lacrosse.html">Women's Lacrosse</a>
+      <a href="womens-fh.html">Women's Field Hockey</a>
+      <a href="football.html">Football</a>
+      <a href="mens-basketball.html">Men's Basketball</a>
+      <a href="womens-basketball.html">Women's Basketball</a>
+      <a href="mens-rowing.html">Men's Rowing</a>
+      <a href="womens-rowing.html">Women's Rowing</a>
+      <a href="womens-softball.html">Women's Softball</a>
+      <a href="track-field.html">Track &amp; Field</a>
+      <a href="swim-dive.html">Swimming &amp; Diving</a>
+      <a href="resources.html">Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Swim Time Converter</h2>
+    <p>
+      Convert times between short course yards (SCY), short course meters (SCM), and long course meters (LCM)
+      using Colorado Timing–style conversion factors—the same classic approach used across college recruiting.
+    </p>
+
+    <form id="convertForm" class="converter-form" novalidate>
+      <label class="converter-field">
+        <span>Event</span>
+        <select id="eventSelect" name="event" required></select>
+      </label>
+
+      <div class="converter-time" role="group" aria-labelledby="timeLabel">
+        <span id="timeLabel">Time</span>
+        <div class="converter-time-inputs">
+          <input id="timeMinutes" name="minutes" type="number" min="0" max="99" step="1" placeholder="0" inputmode="numeric" aria-label="Minutes">
+          <span class="converter-time-sep" aria-hidden="true">:</span>
+          <input id="timeSeconds" name="seconds" type="text" inputmode="decimal" placeholder="52.34" aria-label="Seconds" required>
+        </div>
+      </div>
+
+      <div class="converter-courses">
+        <label class="converter-field">
+          <span>From</span>
+          <select id="fromCourse" name="from" required>
+            <option value="scy">SC Yards</option>
+            <option value="lcm">LC Meters</option>
+            <option value="scm">SC Meters</option>
+          </select>
+        </label>
+        <button type="button" id="swapCourses" class="converter-swap" aria-label="Swap courses">⇄</button>
+        <label class="converter-field">
+          <span>To</span>
+          <select id="toCourse" name="to" required>
+            <option value="scy">SC Yards</option>
+            <option value="lcm">LC Meters</option>
+            <option value="scm">SC Meters</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="converter-field">
+        <span>Altitude adjustment</span>
+        <select id="altitudeSelect" name="altitude"></select>
+      </label>
+
+      <button type="submit" class="converter-submit">Convert</button>
+    </form>
+
+    <p id="convertError" class="converter-error" hidden></p>
+
+    <div id="convertResult" class="converter-result" hidden>
+      <p class="converter-result-label">Converted time</p>
+      <p id="resultTime" class="converter-result-time"></p>
+      <p id="resultDetail" class="converter-result-detail"></p>
+    </div>
+
+    <p class="converter-note">
+      Conversions are estimates for recruiting comparisons, not official NCAA or USA Swimming marks.
+      Long freestyle events convert between paired distances (400m/500y, 800m/1000y, 1500m/1650y).
+      Altitude uses USA Swimming adjustment bands when selected.
+    </p>
+
+    <p>
+      Next step: find coaches in the
+      <a href="swim-dive.html">Swimming &amp; Diving directory</a>
+      or browse more recruiting help on
+      <a href="resources.html">Resources</a>.
+    </p>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 CollegeCoaches.us |
+      <a href="privacypolicy.html">Privacy Policy</a> |
+      <a href="faq.html">FAQ</a> |
+      <a href="contact.html">Contact</a>
+    </p>
+  </footer>
+</body>
+</html>
