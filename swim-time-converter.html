@@ -3,29 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Convert swim times between SCY, SCM, and LCM with a classic Colorado Timing-style converter. Built for college recruiting comparisons.">
+  <meta name="description" content="Free swim time converter for SCY, SCM, and LCM. Instantly convert swimming times between short course yards, short course meters, and long course meters—built for college recruiting.">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="keywords" content="swim converter, swim time converter, swimming time conversion, SCY to LCM, SCM to SCY, college swimming recruiting">
   <link rel="canonical" href="https://www.collegecoaches.us/swim-time-converter.html">
   <meta property="og:site_name" content="College Coach Directory">
-  <meta property="og:title" content="Swim Time Converter | SCY, SCM, LCM">
-  <meta property="og:description" content="Convert swimming times between short course yards, short course meters, and long course meters.">
+  <meta property="og:title" content="Swim Time Converter — Convert SCY, SCM & LCM Times">
+  <meta property="og:description" content="Free swimming time conversion tool. Convert times between short course yards, short course meters, and long course meters.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.collegecoaches.us/swim-time-converter.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Swim Time Converter | SCY, SCM, LCM">
-  <meta name="twitter:description" content="Convert swimming times between short course yards, short course meters, and long course meters.">
+  <meta name="twitter:title" content="Swim Time Converter — Convert SCY, SCM & LCM Times">
+  <meta name="twitter:description" content="Free swimming time conversion tool. Convert times between short course yards, short course meters, and long course meters.">
   <meta name="google-adsense-account" content="ca-pub-9692280538697828">
-  <title>Swim Time Converter | SCY, SCM, LCM | CollegeCoaches.us</title>
+  <title>Swim Time Converter (SCY, SCM, LCM) | Free Swimming Conversion Tool</title>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebApplication","name":"Swim Time Converter","description":"Convert swim times between SCY, SCM, and LCM using Colorado Timing-style conversion factors.","url":"https://www.collegecoaches.us/swim-time-converter.html","applicationCategory":"SportsApplication","operatingSystem":"Any","isPartOf":{"@type":"WebSite","name":"College Coach Directory","url":"https://www.collegecoaches.us/"}}
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Swim Time Converter",
+      "alternateName": ["Swim Converter", "Swimming Time Conversion Tool", "SCY SCM LCM Converter"],
+      "description": "Free swim time converter that converts swimming times between short course yards (SCY), short course meters (SCM), and long course meters (LCM) using Colorado Timing-style factors.",
+      "url": "https://www.collegecoaches.us/swim-time-converter.html",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "Any",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "isPartOf": {"@type": "WebSite", "name": "College Coach Directory", "url": "https://www.collegecoaches.us/"}
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a swim time converter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A swim time converter estimates equivalent race times between pool courses—usually short course yards (SCY), short course meters (SCM), and long course meters (LCM)—so swimmers can compare performances and recruiting times across different pools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert SCY to LCM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose your event, enter your short course yards time, set From to SC Yards and To to LC Meters, then click Convert. The tool applies Colorado Timing-style conversion factors used widely in college swimming recruiting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are converted swim times official?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Converted times are estimates for training and recruiting comparisons. They are not official NCAA or USA Swimming qualifying marks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between SCY, SCM, and LCM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SCY is a 25-yard pool (common in U.S. high school and college meets). SCM is a 25-meter pool. LCM is a 50-meter Olympic pool. More turns in shorter pools usually produce faster times, so conversions help compare apples to apples."
+          }
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.collegecoaches.us/"},
+        {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.collegecoaches.us/resources.html"},
+        {"@type": "ListItem", "position": 3, "name": "Swim Time Converter", "item": "https://www.collegecoaches.us/swim-time-converter.html"}
+      ]
+    }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9692280538697828" crossorigin="anonymous"></script>
   <script src="scripts/swimTimeConverter.js" defer></script>
 </head>
 <body class="text-page">
   <header>
-    <h1>College Coach Directory</h1>
+    <p class="site-brand"><a href="index.html">CollegeCoaches.us</a></p>
     <nav>
       <a href="index.html">Home</a>
       <a href="mens-soccer.html">Men's Soccer</a>
@@ -46,10 +109,18 @@
   </header>
 
   <main>
-    <h2>Swim Time Converter</h2>
+    <p class="converter-breadcrumb">
+      <a href="index.html">Home</a> /
+      <a href="resources.html">Resources</a> /
+      <span>Swim Time Converter</span>
+    </p>
+
+    <h1>Swim Time Converter</h1>
     <p>
-      Convert times between short course yards (SCY), short course meters (SCM), and long course meters (LCM)
-      using Colorado Timing–style conversion factors—the same classic approach used across college recruiting.
+      Use this free <strong>swim converter</strong> to convert swimming times between
+      <strong>short course yards (SCY)</strong>, <strong>short course meters (SCM)</strong>, and
+      <strong>long course meters (LCM)</strong>. Enter your event and time, choose courses, and get an
+      instant swimming time conversion—ideal for college recruiting comparisons.
     </p>
 
     <form id="convertForm" class="converter-form" novalidate>
@@ -109,11 +180,45 @@
       Altitude uses USA Swimming adjustment bands when selected.
     </p>
 
+    <h2>How this swimming time conversion tool works</h2>
+    <ol>
+      <li>Select your event (for example, 100 Free or 200 IM).</li>
+      <li>Enter your time as minutes and seconds (like <code>0:52.34</code> or <code>1:02.15</code>).</li>
+      <li>Choose the course you swam (<strong>SCY</strong>, <strong>SCM</strong>, or <strong>LCM</strong>) and the course you want.</li>
+      <li>Optional: add an altitude adjustment if the swim was at 3,000 feet or higher.</li>
+      <li>Click <strong>Convert</strong> to see your estimated equivalent time.</li>
+    </ol>
+
+    <h2>SCY vs SCM vs LCM</h2>
+    <ul>
+      <li><strong>SCY (short course yards):</strong> 25-yard pools—standard for most U.S. high school and NCAA dual meets.</li>
+      <li><strong>SCM (short course meters):</strong> 25-meter pools—common internationally and in some U.S. meets.</li>
+      <li><strong>LCM (long course meters):</strong> 50-meter Olympic pools—used for Trials, Worlds, and summer championships.</li>
+    </ul>
     <p>
-      Next step: find coaches in the
-      <a href="swim-dive.html">Swimming &amp; Diving directory</a>
-      or browse more recruiting help on
-      <a href="resources.html">Resources</a>.
+      Because shorter pools have more turns and push-offs, the same effort often looks faster in SCY than LCM.
+      A swim time converter helps recruits and families compare yard times with meter times when emailing college coaches.
+    </p>
+
+    <h2>Swim converter FAQ</h2>
+    <h3>What searches does this tool help with?</h3>
+    <p>
+      Athletes commonly look for a <strong>swim converter</strong>, <strong>swim time converter</strong>, or
+      <strong>SCY to LCM converter</strong> when building recruiting short lists and tracking progress across seasons.
+    </p>
+    <h3>Can I convert SCM to SCY?</h3>
+    <p>Yes. Set From to SC Meters and To to SC Yards, then convert. The same works for every SCY / SCM / LCM combination.</p>
+    <h3>Is this the same idea as SwimSwam’s classic converter?</h3>
+    <p>
+      Yes in purpose: a classic course conversion between yards and meters using Colorado Timing–style factors.
+      Use results for planning and outreach, not as official meet entries.
+    </p>
+
+    <p>
+      Ready to reach out? Find coaches in the
+      <a href="swim-dive.html">NCAA swimming and diving coach directory</a>
+      or browse more help on
+      <a href="resources.html">recruiting resources</a>.
     </p>
   </main>
 
